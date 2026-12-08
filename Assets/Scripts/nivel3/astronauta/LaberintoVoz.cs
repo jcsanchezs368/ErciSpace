@@ -10,9 +10,13 @@ public class LaberintoVoz : MonoBehaviour, ISpeechToTextListener
     public TMP_Text texto;
     public LayerMask obstaculos;
     public float velocidad = 3f;
-
+    
     public string[] instrucciones = new string[0];
+    
+    public Animator animator;
 
+    private static readonly int Andando = Animator.StringToHash("Andando");
+    
     private bool ejecutando;
     private bool bloqueado;
     private bool terminado;
@@ -175,6 +179,8 @@ public class LaberintoVoz : MonoBehaviour, ISpeechToTextListener
 
     private IEnumerator Mover(int sentido, int casillas)
     {
+        animator.SetBool(Andando, true);
+
         for (int i = 0; i < casillas; i++)
         {
             Vector3 direccion = jugador.forward * sentido;
@@ -192,18 +198,21 @@ public class LaberintoVoz : MonoBehaviour, ISpeechToTextListener
             if (hayObstaculo)
             {
                 bloqueado = true;
-                yield break;
+                break;
             }
 
             while (Vector3.Distance(jugador.position, destino) > 0.01f)
             {
                 jugador.position = Vector3.MoveTowards(
                     jugador.position, destino, velocidad * Time.deltaTime);
+
                 yield return null;
             }
 
             jugador.position = destino;
         }
+
+        animator.SetBool(Andando, false);
     }
 
     public void OnReadyForSpeech() { texto.text = "Escuchando..."; }

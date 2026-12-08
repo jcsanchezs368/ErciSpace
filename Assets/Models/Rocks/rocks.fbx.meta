@@ -3,7 +3,12 @@ guid: a95e0acae92b85744aee84cfc5d78017
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: color_atlas
+    second: {fileID: 2100000, guid: 45c5c5a0751f4d44f8d237d2fe769db8, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
