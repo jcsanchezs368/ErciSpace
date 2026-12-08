@@ -120,7 +120,7 @@ Material:
     - _ClearCoatSmoothness: 0
     - _ColorMode: 0
     - _Cull: 2
-    - _Cutoff: 0.854
+    - _Cutoff: 0.487
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DistortionBlend: 0.5
@@ -157,11 +157,11 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
-    - _BaseColor: {r: 1, g: 0.95629996, b: 0.4481132, a: 1}
+    - _BaseColor: {r: 1, g: 0.95629996, b: 0.44811308, a: 0.65882355}
     - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
-    - _Color: {r: 1, g: 0.95629996, b: 0.44811314, a: 1}
-    - _EmissionColor: {r: 1, g: 0.50787073, b: 0.1273585, a: 1}
+    - _Color: {r: 1, g: 0.95629996, b: 0.44811308, a: 0.65882355}
+    - _EmissionColor: {r: 3.482202, g: 1.7685086, b: 0.44348803, a: 1}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
