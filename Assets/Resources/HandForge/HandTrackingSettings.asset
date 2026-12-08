@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e31f4d6829634bddb6ba1f09b7b5d21, type: 3}
+  m_Name: HandTrackingSettings
+  m_EditorClassIdentifier: HandForge.HandTracking::HandForge.HandTracking.HandTrackingSettings
+  _model: {fileID: 4900000, guid: 94802ed857ae0da9f8acbae261909318, type: 3}
+  _maxFrameDimension: 640
+  _frameRate: 30
+  _useGpu: 0
+  _minDetectionConfidence: 0.5
+  _minPresenceConfidence: 0.5
+  _minTrackingConfidence: 0.5
+  _stabilization: 1
+  _sourceVerticalFieldOfView: 60
+  _minDistance: 0.15
+  _maxDistance: 3
+  _jointLimits:
+    _enabled: 1
+    _knuckleFlexion: {x: -30, y: 95}
+    _knuckleAbduction: 45
+    _intermediateFlexion: {x: -5, y: 120}
+    _distalFlexion: {x: -15, y: 90}

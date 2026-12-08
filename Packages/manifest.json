@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "com.handforge.handtracking": "https://github.com/ShonubiSamuel/HandForge.git?path=/Packages/com.handforge.handtracking",
+    "com.samuelshonubi.handtracking": "https://github.com/ShonubiSamuel/HandForge.git?path=/Packages/com.samuelshonubi.handtracking",
     "com.unity.ai.navigation": "2.0.14",
     "com.unity.collab-proxy": "2.13.6",
     "com.unity.ide.rider": "3.0.38",
@@ -11,6 +13,7 @@
     "com.unity.timeline": "6.6.0",
     "com.unity.ugui": "2.6.0",
     "com.unity.visualscripting": "1.9.12",
+    "com.yasirkula.speechtotext": "https://github.com/yasirkula/UnitySpeechToText.git",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.ai": "1.0.0",
