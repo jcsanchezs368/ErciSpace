@@ -1,0 +1,3 @@
+<linker>
+    <assembly fullname="HandForge.MediaPipe" preserve="all" />
+</linker>
