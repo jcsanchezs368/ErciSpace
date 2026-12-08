@@ -1,5 +1,25 @@
 {
   "dependencies": {
+    "com.handforge.handtracking": {
+      "version": "https://github.com/ShonubiSamuel/HandForge.git?path=/Packages/com.handforge.handtracking",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.samuelshonubi.handtracking": "1.0.0",
+        "com.unity.modules.video": "1.0.0"
+      },
+      "hash": "e9b973cf52731e2a12e87a6f1425c029289014eb"
+    },
+    "com.samuelshonubi.handtracking": {
+      "version": "https://github.com/ShonubiSamuel/HandForge.git?path=/Packages/com.samuelshonubi.handtracking",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0",
+        "com.unity.test-framework": "1.0.0"
+      },
+      "hash": "e9b973cf52731e2a12e87a6f1425c029289014eb"
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.14",
       "depth": 0,
@@ -70,6 +90,13 @@
       "dependencies": {
         "com.unity.modules.uielements": "1.0.0"
       },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.mobile.android-logcat": {
+      "version": "1.5.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
       "url": "https://packages.unity.com"
     },
     "com.unity.nuget.mono-cecil": {
@@ -202,6 +229,13 @@
         "com.unity.modules.jsonserialize": "1.0.0"
       },
       "url": "https://packages.unity.com"
+    },
+    "com.yasirkula.speechtotext": {
+      "version": "https://github.com/yasirkula/UnitySpeechToText.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "27a99b18ba3d10477b26b91c6c3e8f2b0c391150"
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
