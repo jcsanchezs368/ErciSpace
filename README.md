@@ -28,3 +28,5 @@ Administra el acceso de naves tripuladas al hangar de la corporación ErciSpace,
 > Para ganar, deberás dar acceso a cinco naves permitidas al hangar, sin rechazar ninguna nave permitida, ni aceptar naves vetadas.
 <img width="2340" height="1080" alt="image" src="https://github.com/user-attachments/assets/2b09a282-030f-4511-a93b-4fb3ccc62861" />
 
+Creado por:
+@jcsanchez368 & @mpgiker06
