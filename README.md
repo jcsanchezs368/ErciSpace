@@ -1,10 +1,10 @@
 # ErciSpace 🚀
 Videojuego 3D de móvil con sensor de voz, gestos, giroscopio y arrastre de objetos.
 
-<img width="1860" height="1043" alt="image" src="https://github.com/user-attachments/assets/52a23415-a8ed-4f29-ad07-8c4a20931d53" />
-
+<img width="2340" height="1080" alt="menu" src="https://github.com/user-attachments/assets/2974ec87-0601-4585-94d2-d7c5b66df02f" />
 
 Este videojuego consta de 4 pequeños minijuegos:
+
 
 ## 1. Reparar la nave 🧑‍🚀
 Coloca los objetos de la nave en sus huecos correspondientes. Los objetos aparecerán descolocados y debes arrastrarlos a la posición correcta.
