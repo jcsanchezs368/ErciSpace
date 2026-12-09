@@ -5,7 +5,7 @@ public class MovimientoNave : MonoBehaviour {
     public float velocidadAvance = 10f;
     public float velocidadMaximaLateral = 12f;
     public float zonaMuertaSensor = 0.15f;
-    public bool usarSensorGravedad = false;
+    public bool usarSensorGravedad = true;
 
     public AudioClip sonidoChoque;
     public float volumenChoque = 1f;
