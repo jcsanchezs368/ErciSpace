@@ -19,4 +19,8 @@ public class MainMenu : MonoBehaviour
     {
         SceneManager.LoadScene(nivel);
     }
+    public void Salir()
+    {
+        Application.Quit();
+    }
 }
